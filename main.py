@@ -11,9 +11,10 @@ trigger clears that with room.
 
 All comparisons are integer cross-multiplications: no floats, no wall
 clock, no randomness, no environment reads, so two runs on the same
-data decide the same orders byte for byte. Backtested offline on the
-published dev window with the engine's exact fill maths: net PnL about
-+$30.7, 1 round trip, max drawdown about 1.9%.
+data decide the same orders byte for byte. Official local grade
+(`makefun grade-local --driver process`, commit c9410311): net PnL
++30.672799 USDC, 2 trades, max drawdown 0.019393424, guardrails met,
+L1 regrade reproduced byte for byte (result_sha256 6bc5d8bc...).
 """
 
 import os
